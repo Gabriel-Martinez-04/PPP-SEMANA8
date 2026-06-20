@@ -1,0 +1,7 @@
+La seguridad digital es fundamental para proteger las plataformas tecnológicas utilizadas por comunidades y procesos participativos. 
+Estas plataformas suelen almacenar información importante de los usuarios y de las actividades que realizan. 
+Si no existen medidas de seguridad adecuadas, los datos pueden ser robados, modificados o eliminados por personas no autorizadas. Además, la protección de las credenciales ayuda a evitar accesos indebidos a los sistemas. 
+Mantener los servicios actualizados reduce los riesgos de vulnerabilidades conocidas. También es importante utilizar conexiones seguras para proteger la información durante su transmisión. 
+La seguridad fortalece la confianza de los usuarios en la plataforma. Una comunidad que confía en sus herramientas digitales puede participar de manera más activa. 
+Por ello, la seguridad digital es una responsabilidad técnica y ética para cualquier organización o comunidad.
+
